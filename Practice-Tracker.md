@@ -17,7 +17,7 @@
 | PS-01 | 23-11-2026 | GitHub & LinkedIn Introduction | Professional Development | Recorded |
 | PS-02 | 25-11-2026 | GitHub Workflow & Daily Python Submission | GitHub Practice | Recorded |
 | PS-03 | 27-11-2026 | LinkedIn Profile Optimization | Professional Development | Recorded |
-| PS-04 | — | Pending | — | Not Started |
+| PS-04 | 30-11-2026 | LinkedIn Professional Profile Development | Professional Development | Recorded |
 
 ---
 
