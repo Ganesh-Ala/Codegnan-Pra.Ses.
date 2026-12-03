@@ -7,17 +7,21 @@
 - **Batch:** PFS-HYD-072
 - **Practice Mentor:** Hari Krishna Shetty
 - **Repository:** Codegnan Practice Sessions
+- **Practice Schedule:** Monday, Wednesday and Friday
 
 ---
 
 ## 📊 Practice Session Tracker
 
-| Session | Date | Topic | Category | Status |
-|---|---|---|---|---|
-| PS-01 | 23-11-2026 | GitHub & LinkedIn Introduction | Professional Development | Recorded |
-| PS-02 | 25-11-2026 | GitHub Workflow & Daily Python Submission | GitHub Practice | Recorded |
-| PS-03 | 27-11-2026 | LinkedIn Profile Optimization | Professional Development | Recorded |
-| PS-04 | 30-11-2026 | LinkedIn Professional Profile Development | Professional Development | Recorded |
+| Session | Date | Day | Topic | Category | Status |
+|---|---|---|---|---|---|
+| PS-01 | 23-11-2026 | Monday | GitHub & LinkedIn Introduction | Professional Development | Recorded |
+| PS-02 | 25-11-2026 | Wednesday | GitHub Workflow & Daily Python Submission | GitHub Practice | Recorded |
+| PS-03 | 27-11-2026 | Friday | LinkedIn Profile Optimization | Professional Development | Recorded |
+| PS-04 | 30-11-2026 | Monday | LinkedIn Professional Profile Development | Professional Development | Recorded |
+| PS-05 | 02-12-2026 | Wednesday | Python Assignment Practice – Q1 to Q4 | Python Coding & Assignment Practice | Recorded |
+
+**Practice schedule:** Every Monday, Wednesday and Friday only. Session numbers are assigned to these scheduled practice days.
 
 ---
 
@@ -41,7 +45,7 @@
 | Python | Learning | Improve coding confidence |
 | Problem Solving | Beginner | Solve problems independently |
 | Git | Practicing | Become comfortable with Git commands |
-| GitHub | Practicing | Maintain daily contributions |
+| GitHub | Practicing | Maintain regular contributions |
 | Debugging | Developing | Understand errors independently |
 | LinkedIn | Improving | Maintain a professional profile |
 | Project Development | Upcoming | Build real-world projects |
@@ -53,7 +57,7 @@
 | Metric | Tracking |
 |---|---|
 | Problems Attempted | Update after practice |
-| Independently Solved | Update honestly |
+| Independently Solved | Record honestly |
 | Solved with Hints | Record |
 | Solved with Guidance | Record |
 | Learned from Solution | Record |
@@ -79,6 +83,8 @@
 | Git commands | — | Pending Revision |
 | GitHub workflow | — | Pending Revision |
 | LinkedIn profile sections | — | Pending Revision |
+| Python input and output | — | Pending Revision |
+| Python arithmetic and string operations | — | Pending Revision |
 
 ---
 

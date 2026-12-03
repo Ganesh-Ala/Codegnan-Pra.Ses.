@@ -21,6 +21,7 @@ This repository documents my daily independent practice sessions, practical lear
 | `Day-03~(25-11)` | GitHub workflow practice |
 | `Day-05~(27-11)` | LinkedIn profile optimization |
 | `Day-07~(30-11)` | LinkedIn professional profile development |
+| `Day-09~(02-12)` | Python assignment practice – Student Information Display, Student Marks Calculator, Personal Profile Generator, and Shopping Bill Generator |
 
 Each session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps.
 
