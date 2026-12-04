@@ -14,7 +14,7 @@ Concepts to Use:
 ''')
 print()
 
-num1 = int(input("Enter a NUmber: "))
+num1 = int(input("Enter a Number: "))
 num2 = int(input("Enter a Number: "))
 if num1 > num2:
     print(num1, "is greater than", num2)
@@ -30,5 +30,5 @@ print("Equal to =", num1 == num2)
 print("Not Equal =", num1 != num2)
 print("Greater than =", num1 > num2)
 print("Less than =", num1 < num2)
-print("Great or Equal =", num1 >= num2)
-print("Less or Equal =", num1 <= num2)
+print("Greatthan or Equal =", num1 >= num2)
+print("Lessthan or Equal =", num1 <= num2)

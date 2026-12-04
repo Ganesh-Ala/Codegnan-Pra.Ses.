@@ -2,7 +2,7 @@
 
 Welcome to my **Codegnan Python Full Stack Development Practice Repository**.
 
-This repository documents my daily independent practice sessions, practical learning, assignments, technical skills, debugging experiences, and professional development activities during my training at Codegnan, Hyderabad.
+This repository documents my independent practice sessions, practical learning, assignments, technical skills, debugging experiences, and professional development activities during my training at Codegnan, Hyderabad.
 
 ## 🎯 Purpose
 
@@ -18,10 +18,11 @@ This repository documents my daily independent practice sessions, practical lear
 | Folder | Description |
 |---|---|
 | `Day-01~(23-11)` | GitHub and LinkedIn introduction |
-| `Day-03~(25-11)` | GitHub workflow practice |
+| `Day-03~(25-11)` | GitHub workflow and daily Python submission |
 | `Day-05~(27-11)` | LinkedIn profile optimization |
 | `Day-07~(30-11)` | LinkedIn professional profile development |
 | `Day-09~(02-12)` | Python assignment practice – Student Information Display, Student Marks Calculator, Personal Profile Generator, and Shopping Bill Generator |
+| `Day-11~(04-12)` | Python assignment practice – Mathematical Operations Calculator, Number Comparison Program, and Employee Salary Calculator |
 
 Each session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps.
 
@@ -61,9 +62,11 @@ Additional technologies will be added as I learn them.
 
 ## 📊 Progress Tracking
 
-Practice progress is maintained through individual session documentation and a central tracker.
+Practice progress is maintained through individual session documentation and a central `Practice-Tracker.md` file.
 
-**My goal:** Become confident in programming, problem-solving, development workflows, and real-world project building.
+**Practice Schedule:** Monday, Wednesday, and Friday.
+
+**My Goal:** Become confident in programming, problem-solving, development workflows, and real-world project building.
 
 ---
 

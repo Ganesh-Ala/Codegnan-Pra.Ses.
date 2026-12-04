@@ -17,7 +17,7 @@ print("Mathematical Operations Calculator")
 num1 = int(input("Enter a Number: "))
 num2 = int(input("Enter a Number: "))
 addition = num1 + num2
-subraction = num1 - num2
+subtraction = num1 - num2
 multiplication = num1 * num2
 division = num1 / num2
 floor = num1 // num2
@@ -25,7 +25,7 @@ remainder = num1 % num2
 exponentiation = num1 ** num2
 print(f'''
       Added: {addition}, 
-      Subtracted: {subraction}, 
+      Subtracted: {subtraction}, 
       Multiplied: {multiplication}, 
       Divided: {division}, 
       Floor Division: {floor}, 

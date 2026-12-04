@@ -20,8 +20,11 @@
 | PS-03 | 27-11-2026 | Friday | LinkedIn Profile Optimization | Professional Development | Recorded |
 | PS-04 | 30-11-2026 | Monday | LinkedIn Professional Profile Development | Professional Development | Recorded |
 | PS-05 | 02-12-2026 | Wednesday | Python Assignment Practice – Q1 to Q4 | Python Coding & Assignment Practice | Recorded |
+| PS-06 | 04-12-2026 | Friday | Python Assignment Practice – Mathematical Operations, Number Comparison & Employee Salary Calculator | Python Coding & Assignment Practice | Ready to Commit |
 
-**Practice schedule:** Every Monday, Wednesday and Friday only. Session numbers are assigned to these scheduled practice days.
+**Practice Schedule:** Every Monday, Wednesday and Friday only.
+
+**Note:** Session numbers follow the scheduled independent practice days. Classroom learning is documented separately.
 
 ---
 
@@ -85,6 +88,8 @@
 | LinkedIn profile sections | — | Pending Revision |
 | Python input and output | — | Pending Revision |
 | Python arithmetic and string operations | — | Pending Revision |
+| Python comparison operators | — | Pending Revision |
+| Division by zero handling | — | Pending Revision |
 
 ---
 
@@ -97,6 +102,8 @@
 5. Maintain professional LinkedIn updates.
 6. Build mini-projects during training.
 7. Maintain documentation for every practice session.
+8. Practise conditional statements and arithmetic operations.
+9. Improve code readability and error handling.
 
 ---
 
