@@ -24,7 +24,9 @@ This repository documents my independent practice sessions, practical learning, 
 | `Day-09~(02-12)` | Python assignment practice – Student Information Display, Student Marks Calculator, Personal Profile Generator, and Shopping Bill Generator |
 | `Day-11~(04-12)` | Python assignment practice – Mathematical Operations Calculator, Number Comparison Program, and Employee Salary Calculator |
 
-Each session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps.
+*Note: PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.*
+
+Each completed session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps.
 
 ## 📚 Practice Categories
 
@@ -65,6 +67,12 @@ Additional technologies will be added as I learn them.
 Practice progress is maintained through individual session documentation and a central `Practice-Tracker.md` file.
 
 **Practice Schedule:** Monday, Wednesday, and Friday.
+
+## 📌 Session Updates
+
+| Session | Date | Status |
+|---|---|---|
+| PS-07 | 07-12-2026 | Cancelled |
 
 **My Goal:** Become confident in programming, problem-solving, development workflows, and real-world project building.
 
