@@ -182,6 +182,6 @@ I also reviewed the importance of writing readable code, using meaningful variab
 
 ---
 
-**PS-06 Status:** Documentation prepared – pending GitHub commit.
+**PS-06 Status:** Documentation Recorded – Committed to GitHub.
 
 **Learning consistently. Practising independently. Improving every session.**

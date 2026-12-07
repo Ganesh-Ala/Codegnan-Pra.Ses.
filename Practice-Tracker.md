@@ -20,8 +20,8 @@
 | PS-03 | 27-11-2026 | Friday | LinkedIn Profile Optimization | Professional Development | Recorded |
 | PS-04 | 30-11-2026 | Monday | LinkedIn Professional Profile Development | Professional Development | Recorded |
 | PS-05 | 02-12-2026 | Wednesday | Python Assignment Practice – Q1 to Q4 | Python Coding & Assignment Practice | Recorded |
-| PS-06 | 04-12-2026 | Friday | Python Assignment Practice – Mathematical Operations, Number Comparison & Employee Salary Calculator | Python Coding & Assignment Practice | Ready to Commit |
-| PS-07 | 07-12-2026 | Cancelled |
+| PS-06 | 04-12-2026 | Friday | Python Assignment Practice – Mathematical Operations, Number Comparison & Employee Salary Calculator | Python Coding & Assignment Practice | Recorded |
+| PS-07 | 07-12-2026 | Monday | Practice Session Cancelled | Independent Practice | Cancelled |
 **Practice Schedule:** Every Monday, Wednesday and Friday only.
 
 **Note:** Session numbers follow the scheduled independent practice days. Classroom learning is documented separately.
