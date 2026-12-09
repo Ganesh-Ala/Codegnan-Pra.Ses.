@@ -23,6 +23,7 @@ This repository documents my independent practice sessions, practical learning, 
 | `Day-07~(30-11)` | LinkedIn professional profile development |
 | `Day-09~(02-12)` | Python assignment practice – Student Information Display, Student Marks Calculator, Personal Profile Generator, and Shopping Bill Generator |
 | `Day-11~(04-12)` | Python assignment practice – Mathematical Operations Calculator, Number Comparison Program, and Employee Salary Calculator |
+| `Day-14~(09-12)` | Python assignment practice – Assignment Operators Demonstration, Student Scholarship Eligibility Checker, Membership Operators Search Program, String Information Display, String Indexing and Slicing, String Operations, and Name Formatting Application |
 
 *Note: PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.*
 
@@ -72,7 +73,16 @@ Practice progress is maintained through individual session documentation and a c
 
 | Session | Date | Status |
 |---|---|---|
+| PS-01 | 23-11-2026 | Recorded |
+| PS-02 | 25-11-2026 | Recorded |
+| PS-03 | 27-11-2026 | Recorded |
+| PS-04 | 30-11-2026 | Recorded |
+| PS-05 | 02-12-2026 | Recorded |
+| PS-06 | 04-12-2026 | Recorded |
 | PS-07 | 07-12-2026 | Cancelled |
+| PS-08 | 09-12-2026 | Recorded |
+
+*Note: Practice Session numbers follow the independent practice schedule. They are separate from the regular PFS classroom Day numbers.*
 
 **My Goal:** Become confident in programming, problem-solving, development workflows, and real-world project building.
 

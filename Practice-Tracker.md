@@ -22,6 +22,8 @@
 | PS-05 | 02-12-2026 | Wednesday | Python Assignment Practice – Q1 to Q4 | Python Coding & Assignment Practice | Recorded |
 | PS-06 | 04-12-2026 | Friday | Python Assignment Practice – Mathematical Operations, Number Comparison & Employee Salary Calculator | Python Coding & Assignment Practice | Recorded |
 | PS-07 | 07-12-2026 | Monday | Practice Session Cancelled | Independent Practice | Cancelled |
+| PS-08 | 09-12-2026 | Wednesday | Python Assignment Practice – Assignment Operators, Scholarship Eligibility, Membership Operators & String Operations | Python Coding & Assignment Practice | Recorded |
+
 **Practice Schedule:** Every Monday, Wednesday and Friday only.
 
 **Note:** Session numbers follow the scheduled independent practice days. Classroom learning is documented separately.
@@ -90,6 +92,11 @@
 | Python arithmetic and string operations | — | Pending Revision |
 | Python comparison operators | — | Pending Revision |
 | Division by zero handling | — | Pending Revision |
+| Assignment operators | — | Practised – PS-08 |
+| Conditional statements and nested conditions | — | Practised – PS-08 |
+| Membership operators (`in`, `not in`) | — | Practised – PS-08 |
+| String indexing and slicing | — | Practised – PS-08 |
+| String methods (`strip`, `upper`, `lower`, `title`, `split`) | — | Practised – PS-08 |
 
 ---
 
@@ -104,6 +111,8 @@
 7. Maintain documentation for every practice session.
 8. Practise conditional statements and arithmetic operations.
 9. Improve code readability and error handling.
+10. Strengthen Python string operations and membership operators.
+11. Review and correct the issues identified in PS-08 assignments.
 
 ---
 
