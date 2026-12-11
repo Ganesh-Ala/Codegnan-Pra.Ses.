@@ -20,3 +20,5 @@ str2 = input("Enter a Another Word: ")
 join = str1 + " " + str2 + " "
 print(join)
 print(join * 5)
+print(join.upper())
+print(join.lower())
